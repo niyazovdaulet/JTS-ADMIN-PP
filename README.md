@@ -13,6 +13,7 @@
 | `index.html` | Оглавление | — |
 | `privacy.html` | Политика конфиденциальности | **App Store Connect → App Privacy → Privacy Policy URL**, Google Play → Privacy policy |
 | `terms.html` | Условия использования | App Store Connect → License Agreement (по желанию), ссылка из политики |
+| `delete-account.html` | Удаление аккаунта и данных | **Google Play → Data safety → Delete data URL** |
 | `support.html` | Поддержка и контакты | **App Store Connect → Support URL** |
 
 Общие `style.css` и `lang.js` скопированы из сайта приложения ученика. Языки: русский и
